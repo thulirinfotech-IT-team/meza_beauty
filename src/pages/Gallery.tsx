@@ -1,3 +1,4 @@
+import SEO from "@/components/SEO";
 import { useState } from "react";
 import { motion } from "framer-motion";
 import SectionWrapper from "@/components/SectionWrapper";
@@ -28,6 +29,12 @@ const Gallery = () => {
 
   return (
     <div className="pt-20">
+      <SEO
+        title="Gallery"
+        description="Browse the Meza Beauty Parlour photo gallery — see our salon interior, bridal makeovers, hair transformations and beauty treatments in Salem."
+        keywords="beauty parlour gallery Salem, bridal makeover photos, salon interior Salem, hair transformation Salem"
+        url="/gallery"
+      />
       <section className="relative h-[30vh] flex items-center justify-center bg-muted">
         <div className="text-center">
           <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="section-heading mb-2">

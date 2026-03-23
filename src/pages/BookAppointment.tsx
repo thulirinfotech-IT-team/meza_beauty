@@ -1,3 +1,4 @@
+import SEO from "@/components/SEO";
 import { useState, useEffect } from "react";
 import { useSearchParams } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
@@ -265,6 +266,12 @@ const BookAppointment = () => {
 
   return (
     <div className="pt-20 min-h-screen bg-background">
+      <SEO
+        title="Book Appointment"
+        description="Book your beauty appointment at Meza Beauty Parlour, Salem. Choose your service, pick a date and time — we confirm via WhatsApp instantly."
+        keywords="book beauty appointment Salem, salon booking Salem, WhatsApp appointment beauty parlour Salem"
+        url="/book"
+      />
 
       {/* ── Hero ── */}
       <section className="relative h-[32vh] flex items-center justify-center overflow-hidden bg-muted">

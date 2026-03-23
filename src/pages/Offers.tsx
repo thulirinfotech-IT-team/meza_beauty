@@ -1,3 +1,4 @@
+import SEO from "@/components/SEO";
 import { useState } from "react";
 import { motion } from "framer-motion";
 import SectionWrapper from "@/components/SectionWrapper";
@@ -91,6 +92,12 @@ const Offers = () => {
 
   return (
     <div className="pt-20">
+      <SEO
+        title="Special Offers"
+        description="Exclusive beauty offers at Meza Beauty Parlour Salem — discounts on glow facial, bridal makeup, party makeup, skin polish and more. Limited time deals!"
+        keywords="beauty offers Salem, facial discount Salem, bridal makeup offer, skin polish offer Salem"
+        url="/offers"
+      />
 
       {/* ── HERO BANNER ─────────────────────────────────────────────────────── */}
       <section className="relative h-[50vh] min-h-[340px] flex items-center justify-center overflow-hidden">

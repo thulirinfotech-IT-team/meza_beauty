@@ -1,3 +1,4 @@
+import SEO from "@/components/SEO";
 import { motion } from "framer-motion";
 import { Link, useNavigate } from "react-router-dom";
 import TestimonialSlider from "@/components/TestimonialSlider";
@@ -150,6 +151,12 @@ const BokehCircle = ({ size, top, left, color, delay }: { size: number; top: str
 const Home = () => {
   return (
     <div>
+      <SEO
+        title="Home"
+        description="Meza Beauty Parlour in Kalarampatti, Salem — premium facial, bridal makeup, hair treatment, nail art, waxing and spa services. Book your appointment via WhatsApp."
+        keywords="beauty parlour Salem, facial Salem, bridal makeup Salem, hair treatment Kalarampatti, nail art Salem, waxing Salem, spa Salem"
+        url="/"
+      />
 
       {/* ═══════════════════════════════════════════════════════════════════ */}
       {/* HERO SECTION */}

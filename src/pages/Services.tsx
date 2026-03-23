@@ -1,3 +1,4 @@
+import SEO from "@/components/SEO";
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { FaWhatsapp } from "react-icons/fa";
@@ -481,6 +482,12 @@ const Services = () => {
 
   return (
     <div className="svc-page-bg pt-20 min-h-screen">
+      <SEO
+        title="Services"
+        description="Explore 100+ beauty services at Meza Beauty Parlour Salem — facial, bleach, hair cut & colouring, bridal makeup, waxing, nail art, mehandi, pedicure, manicure and more."
+        keywords="beauty services Salem, facial Salem, hair cut Salem, bridal makeup Salem, waxing Salem, nail art Salem, mehandi Salem, pedicure Salem, manicure Salem"
+        url="/services"
+      />
 
       {/* ── Hero ── */}
       <section className="svc-hero-bg relative h-[38vh] flex items-center justify-center overflow-hidden">

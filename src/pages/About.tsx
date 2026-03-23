@@ -1,3 +1,4 @@
+import SEO from "@/components/SEO";
 import { motion } from "framer-motion";
 import SectionWrapper from "@/components/SectionWrapper";
 import aboutImg from "@/assets/about-salon.png";
@@ -14,6 +15,12 @@ const values = [
 const About = () => {
   return (
     <div className="pt-20">
+      <SEO
+        title="About Us"
+        description="Learn about Meza Beauty Parlour — founded by Janani with 5+ years of expertise in luxury beauty treatments in Kalarampatti, Salem, Tamil Nadu."
+        keywords="about Meza Beauty Parlour, beauty salon Salem, Janani beautician, luxury beauty Salem"
+        url="/about"
+      />
       {/* Hero Banner */}
       <section className="relative h-[40vh] flex items-center justify-center overflow-hidden">
         <img src={aboutImg} alt="About Misa" className="absolute inset-0 w-full h-full object-cover" />

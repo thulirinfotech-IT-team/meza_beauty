@@ -1,3 +1,4 @@
+import SEO from "@/components/SEO";
 import { useState } from "react";
 import { motion } from "framer-motion";
 import SectionWrapper from "@/components/SectionWrapper";
@@ -15,6 +16,12 @@ const Contact = () => {
 
   return (
     <div className="pt-20">
+      <SEO
+        title="Contact Us"
+        description="Contact Meza Beauty Parlour in Kalarampatti, Salem. Call +91 87542 68232, email mezabeautyacademy@gmail.com or visit us Mon–Sat 9AM–8PM."
+        keywords="contact beauty parlour Salem, Meza Beauty Parlour address, beauty salon phone number Salem"
+        url="/contact"
+      />
       <section className="relative h-[30vh] flex items-center justify-center bg-muted">
         <div className="text-center">
           <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="section-heading mb-2">

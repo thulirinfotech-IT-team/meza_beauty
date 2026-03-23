@@ -1,3 +1,4 @@
+import SEO from "@/components/SEO";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { FaGraduationCap, FaCheckCircle, FaWhatsapp, FaGift, FaCertificate, FaCamera, FaHandSparkles } from "react-icons/fa";
@@ -138,6 +139,12 @@ const itemVariants = {
 const Courses = () => {
   return (
     <div className="pt-20 min-h-screen bg-background overflow-hidden relative">
+      <SEO
+        title="Beauty Courses"
+        description="Join Meza Beauty Academy in Salem — professional courses in makeup, beautician, bridal hairstyle, saree draping and nail art. Enrol via WhatsApp today."
+        keywords="beauty courses Salem, makeup artist course Salem, beautician course Salem, nail art course, bridal hairstyle course Salem"
+        url="/courses"
+      />
       
       {/* Background Animated Blobs */}
       <motion.div
